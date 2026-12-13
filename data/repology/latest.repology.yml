@@ -1,6 +1,6 @@
-- repo: nix_stable_25_05
-  srcname: doit
-  visiblename: doit
+- repo: nix_stable_24_11
+  srcname: python312Packages.doit
+  visiblename: python3.12-doit
   version: 0.36.0
   origversion: null
   status: outdated
@@ -9,6 +9,58 @@
     - mail@pascal-wittmann.de
   licenses:
     - MIT
+  categories:
+    - python312Packages
+- repo: nix_stable_24_11
+  srcname: python311Packages.doit
+  visiblename: python3.11-doit
+  version: 0.36.0
+  origversion: null
+  status: outdated
+  summary: Task management & automation tool
+  maintainers:
+    - mail@pascal-wittmann.de
+  licenses:
+    - MIT
+  categories:
+    - python311Packages
+- repo: nix_stable_24_05
+  srcname: doit
+  visiblename: doit
+  version: 0.36.0
+  origversion: null
+  status: outdated
+  summary: A task management & automation tool
+  maintainers:
+    - mail@pascal-wittmann.de
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: python311Packages.doit
+  visiblename: python3.11-doit
+  version: 0.36.0
+  origversion: null
+  status: outdated
+  summary: A task management & automation tool
+  maintainers:
+    - mail@pascal-wittmann.de
+  licenses:
+    - MIT
+  categories:
+    - python311Packages
+- repo: nix_stable_24_05
+  srcname: python312Packages.doit
+  visiblename: python3.12-doit
+  version: 0.36.0
+  origversion: null
+  status: outdated
+  summary: A task management & automation tool
+  maintainers:
+    - mail@pascal-wittmann.de
+  licenses:
+    - MIT
+  categories:
+    - python312Packages
 - repo: alpine_edge
   subrepo: testing
   srcname: py3-doit
@@ -20,6 +72,17 @@
   summary: A Python Automation Tool
   maintainers:
     - fabian@affolter-engineering.ch
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: doit
+  visiblename: doit
+  version: 0.36.0
+  origversion: null
+  status: outdated
+  summary: Task management & automation tool
+  maintainers:
+    - mail@pascal-wittmann.de
   licenses:
     - MIT
 - repo: alpine_edge
@@ -285,19 +348,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: nix_stable_24_11
-  srcname: python311Packages.doit
-  visiblename: python3.11-doit
-  version: 0.36.0
-  origversion: null
-  status: outdated
-  summary: Task management & automation tool
-  maintainers:
-    - mail@pascal-wittmann.de
-  licenses:
-    - MIT
-  categories:
-    - python311Packages
 - repo: fedora_45
   subrepo: release
   srcname: python-doit
@@ -440,44 +490,7 @@
   summary: A task management and automation tool
   licenses:
     - MIT
-- repo: nix_stable_24_05
-  srcname: python312Packages.doit
-  visiblename: python3.12-doit
-  version: 0.36.0
-  origversion: null
-  status: outdated
-  summary: A task management & automation tool
-  maintainers:
-    - mail@pascal-wittmann.de
-  licenses:
-    - MIT
-  categories:
-    - python312Packages
-- repo: nix_stable_24_05
-  srcname: python311Packages.doit
-  visiblename: python3.11-doit
-  version: 0.36.0
-  origversion: null
-  status: outdated
-  summary: A task management & automation tool
-  maintainers:
-    - mail@pascal-wittmann.de
-  licenses:
-    - MIT
-  categories:
-    - python311Packages
-- repo: nix_stable_24_05
-  srcname: doit
-  visiblename: doit
-  version: 0.36.0
-  origversion: null
-  status: outdated
-  summary: A task management & automation tool
-  maintainers:
-    - mail@pascal-wittmann.de
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
+- repo: nix_stable_25_05
   srcname: doit
   visiblename: doit
   version: 0.36.0
@@ -488,19 +501,6 @@
     - mail@pascal-wittmann.de
   licenses:
     - MIT
-- repo: nix_stable_24_11
-  srcname: python312Packages.doit
-  visiblename: python3.12-doit
-  version: 0.36.0
-  origversion: null
-  status: outdated
-  summary: Task management & automation tool
-  maintainers:
-    - mail@pascal-wittmann.de
-  licenses:
-    - MIT
-  categories:
-    - python312Packages
 - repo: nix_stable_25_05
   srcname: python312Packages.doit
   visiblename: python3.12-doit
@@ -539,19 +539,6 @@
   licenses:
     - MIT
 - repo: nix_stable_25_11
-  srcname: python313Packages.doit
-  visiblename: python3.13-doit
-  version: 0.36.0
-  origversion: null
-  status: outdated
-  summary: Task management & automation tool
-  maintainers:
-    - mail@pascal-wittmann.de
-  licenses:
-    - MIT
-  categories:
-    - python313Packages
-- repo: nix_stable_25_11
   srcname: python312Packages.doit
   visiblename: python3.12-doit
   version: 0.36.0
@@ -564,6 +551,19 @@
     - MIT
   categories:
     - python312Packages
+- repo: nix_stable_25_11
+  srcname: python313Packages.doit
+  visiblename: python3.13-doit
+  version: 0.36.0
+  origversion: null
+  status: outdated
+  summary: Task management & automation tool
+  maintainers:
+    - mail@pascal-wittmann.de
+  licenses:
+    - MIT
+  categories:
+    - python313Packages
 - repo: nix_stable_26_05
   srcname: python313Packages.doit
   visiblename: doit
@@ -578,7 +578,7 @@
   categories:
     - python313Packages
 - repo: nix_stable_26_05
-  srcname: python314Packages.doit
+  srcname: doit
   visiblename: doit
   version: 0.36.0
   origversion: null
@@ -588,10 +588,8 @@
     - mail@pascal-wittmann.de
   licenses:
     - MIT
-  categories:
-    - python314Packages
 - repo: nix_stable_26_05
-  srcname: doit
+  srcname: python314Packages.doit
   visiblename: doit
   version: 0.36.0
   origversion: null
@@ -601,30 +599,8 @@
     - mail@pascal-wittmann.de
   licenses:
     - MIT
-- repo: nix_stable_26_11
-  srcname: python314Packages.doit
-  visiblename: doit
-  version: 0.37.0
-  origversion: null
-  status: newest
-  summary: Task management & automation tool
-  maintainers:
-    - mail@pascal-wittmann.de
-  licenses:
-    - MIT
   categories:
     - python314Packages
-- repo: nix_stable_26_11
-  srcname: doit
-  visiblename: doit
-  version: 0.37.0
-  origversion: null
-  status: newest
-  summary: Task management & automation tool
-  maintainers:
-    - mail@pascal-wittmann.de
-  licenses:
-    - MIT
 - repo: nix_stable_26_11
   srcname: python313Packages.doit
   visiblename: doit
@@ -638,6 +614,30 @@
     - MIT
   categories:
     - python313Packages
+- repo: nix_stable_26_11
+  srcname: doit
+  visiblename: doit
+  version: 0.37.0
+  origversion: null
+  status: newest
+  summary: Task management & automation tool
+  maintainers:
+    - mail@pascal-wittmann.de
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: python314Packages.doit
+  visiblename: doit
+  version: 0.37.0
+  origversion: null
+  status: newest
+  summary: Task management & automation tool
+  maintainers:
+    - mail@pascal-wittmann.de
+  licenses:
+    - MIT
+  categories:
+    - python314Packages
 - repo: nix_unstable
   srcname: python313Packages.doit
   visiblename: doit
@@ -651,21 +651,6 @@
     - MIT
   categories:
     - python313Packages
-- repo: ubuntu_18_04
-  subrepo: bionic/universe
-  srcname: doit
-  binnames:
-    - python3-doit
-    - python-doit-doc
-  visiblename: doit
-  version: 0.30.3
-  origversion: 0.30.3-3
-  status: outdated
-  maintainers:
-    - tin@debian.org
-    - dererk@debian.org
-  categories:
-    - universe/misc
 - repo: nix_unstable
   srcname: python314Packages.doit
   visiblename: doit
@@ -893,6 +878,21 @@
   visiblename: doit
   version: 0.28.0
   origversion: 0.28.0-1
+  status: outdated
+  maintainers:
+    - tin@debian.org
+    - dererk@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
+  srcname: doit
+  binnames:
+    - python3-doit
+    - python-doit-doc
+  visiblename: doit
+  version: 0.30.3
+  origversion: 0.30.3-3
   status: outdated
   maintainers:
     - tin@debian.org
